@@ -5,6 +5,8 @@ projectile:
   settings: grenade
 ```
 
+***
+
 #### Color & Formatting codes
 
 Whenever the text you enter in a configuration is going to be displayed to some player, it most likely supports color and formatting codes.<br>
@@ -40,6 +42,8 @@ An overview over how the result of those color and formatting codes looks like c
 
 Note: If you use color codes, you have to surround the entire string with quotes as shown delow.
 
+***
+
 #### Special characters
 
 Some special characters require that you surround the whole string with single or double quotes.
@@ -52,6 +56,8 @@ Examples:
 
 ~~If you use non-ascii special characters, you will have to make sure that your configuration is encoded in utf-8.~~<br>
 TODO: Currently non-ascii special characters are not yet supported, so they might not work, even with utf-8 config file encoding..
+
+***
 
 #### Placeholders
 
