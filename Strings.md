@@ -9,40 +9,40 @@ projectile:
 
 Whenever the text you enter in a configuration is going to be displayed to some player, it most likely supports color and formatting codes.<br>
 Examples are: messages printed to players, item display names, item lore, ..
+```
+Code    Result
+--------------------
+&0      Black
+&1      Dark Blue
+&2      Dark Green
+&3      Dark Aqua
+&4      Dark Red
+&5      Purple
+&6      Gold
+&7      Gray
+&8      Dark Gray
+&9      Blue
+&a      Green
+&b      Aqua
+&c      Red
+&d      Light Purple
+&e      Yellow
+&f      White
+&k      Obfuscated
+&l      Bold
+&m      Strikethrough
+&n      Underline
+&o      Italic
+&r      Reset
+\n      New Line (usually not supported though)
+```
+An overview over how the result of those color and formatting codes looks like can be found in the [**minecraft wiki**](http://minecraft.gamepedia.com/Formatting_codes).
 
-The following color and formatting codes are available:
-
-Code | Result
-:---: | :---
-&0 | Black
-&1 | Dark Blue
-&2 | Dark Green
-&3 | Dark Aqua
-&4 | Dark Red
-&5 | Purple
-&6 | Gold
-&7 | Gray
-&8 | Dark Gray
-&9 | Blue
-&a | Green
-&b | Aqua
-&c | Red
-&d | Light Purple
-&e | Yellow
-&f | White
-&k | Obfuscated
-&l | Bold
-&m | Strikethrough
-&n | Underline
-&o | Italic
-&r | Reset
-\n | New Line (usually not supported though)
-
-If you use color codes you have to put the string in quotes as shown above.
+Note: If you use color codes, you have to surround the entire string with quotes as shown delow.
 
 #### Special characters
 
-Some special characters require that you put the whole string into single or double quotes.
+Some special characters require that you surround the whole string with single or double quotes.
 Examples:
 ```
 'This is some &acolored &rtext'
@@ -51,7 +51,7 @@ Examples:
 ```
 
 ~~If you use non-ascii special characters, you will have to make sure that your configuration is encoded in utf-8.~~<br>
-TODO: Currently special characters are not yet supported, so they might not work, even with utf-8 config file encoding..
+TODO: Currently non-ascii special characters are not yet supported, so they might not work, even with utf-8 config file encoding..
 
 #### Placeholders
 
