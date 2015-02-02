@@ -8,7 +8,10 @@ colors:
 fade colors: []
 ```
 
+***
+
 ### Currently available firework effect types are:
+
 ```
 BALL
 BALL_LARGE
