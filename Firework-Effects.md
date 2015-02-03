@@ -10,7 +10,7 @@ fade colors: []
 
 ***
 
-### Currently available firework effect types are:
+#### Currently available firework effect types are:
 
 ```
 BALL
