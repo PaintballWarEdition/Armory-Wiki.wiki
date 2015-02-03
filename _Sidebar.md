@@ -11,6 +11,4 @@
 * [[Turrets]]
 * [[Gifts]]
 
-**Setting Types**
-
-* [[Firework Effects]]
+**[[Setting Types]]**
