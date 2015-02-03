@@ -84,4 +84,4 @@ More information on how volumn and pitch affect the sound can be found in the [*
 
 Sometimes there are different settings for **_player sounds_** and **_world sounds_**:
 * _Player sounds_ will be hearable by the affected player only.
-* _World sounds_ are played for everyone hearable in a certain range (depending on the sounds's volumn).
+* _World sounds_ are played for everyone hearable in a certain range (depending on the volumn of the sound).
