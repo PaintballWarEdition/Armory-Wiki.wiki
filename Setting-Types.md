@@ -76,9 +76,9 @@ You can find an overview about blocks and items which use data values, and their
 Sounds are specified in the format `SOUND-VOLUMN-PITCH-DELAY`<br>
 
 * `SOUND` is the name of one of the available sound types, which can be found [**here**](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html).
-* `VOLUMN` is a decimal number ranging from `0.0` to `1.0`. Any value greater than `1.0` will increase the range at which the sound will be hearable. The default value is `1.0`.
-* `PITCH` is a decimal number ranging from `0.0` to `2.0`, and determines the sounds pitch. The default value is `1.0`.
-* `DELAY` is a whole number and determines the delay in ticks, before the sound is actually going to be played. The default value is `0`
+* `VOLUMN` is a decimal number ranging from `0.0` to `1.0` (default `1.0`). Any value greater than `1.0` will increase the range at which the sound will be hearable.
+* `PITCH` is a decimal number ranging from `0.0` to `2.0` (default `1.0`), and determines the sound's pitch.
+* `DELAY` is a positive whole number (default `0`) and determines the delay in ticks, before the sound is going to be played.
 
 More information on how volumn and pitch affect the sound can be found in the [**minecraft wiki**](http://minecraft.gamepedia.com/Commands#playsound).
 
