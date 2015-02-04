@@ -2,8 +2,10 @@
 
 ### About
 
-Armory is a framework which adds lots of highly customizable and fun to use weapons and other types of gadgets to minecraft.<br>
+Armory is a framework which adds highly customizable and fun to use weapons and other unique types of gadgets to minecraft.<br>
 It is used by multiple plugins, including [**Paintball War Edition**](https://github.com/PaintballWarEdition/Paintball-Wiki) and [**BattleGadgets**](https://github.com/PaintballWarEdition/BattleGadgets-Issues).
+
+Creating new guns and weapons is as easy as creating a few configuration files and choosing from the wide range of available settings. Take a look at the documentation of the available **[[Weapon Types & Modules]]**.
 
 ### Directory structure
 
@@ -12,7 +14,7 @@ Because Armory can be used by multiple plugins on the server, it will create it'
 The whole directory structure looks like this:
 
 ```
-../plugins/ # The servers plugins folder
+../plugins/ # The server's plugins folder
     +--Armory/ # Base directory for Armory
         |-- config.yml # Contains core Armory settings
         |-- lang/ # Contains all Armory language files
@@ -31,7 +33,7 @@ The whole directory structure looks like this:
              |-- projectiles/
              |    +-- settings/
              |         +-- ..
-             |-- weapons/
+             |-- guns/
              |    +-- settings/
              |         |-- marker.yml
              |         |-- grenade.yml
