@@ -5,7 +5,7 @@
 Armory adds highly customizable guns and other unique and fun to use weapon and gadget types to minecraft.<br>
 It is used by multiple plugins, including [**Paintball War Edition**](https://github.com/PaintballWarEdition/Paintball-Wiki) and [**BattleGadgets**](https://github.com/PaintballWarEdition/BattleGadgets-Issues).
 
-Creating new guns and weapons is as easy as creating a few configuration files and choosing from the wide range of available settings. Take a look at the documentation of the available **[[Weapon Types & Modules]]**.
+Creating new guns and weapons is as easy as creating a few configuration files and choosing from the wide range of available settings. Take a look at the documentation of the available **[[Weapon Types & Modules]]** to find out more.
 
 ### Directory structure
 
