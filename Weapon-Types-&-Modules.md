@@ -3,6 +3,7 @@ Armory splits it's functionality into different 'modules', which either add comp
 Having those components separated from each other allows reusing them in different weapons:
 * For example you can configure a bullet projectile once and then reuse it among different guns.
 * Or you could create an airstrike which uses the flashbang grenade projectile for it's bombs.
+* **. . .** There are lots of possible combinations for new weapons and gadgets.
 
 ***
 
