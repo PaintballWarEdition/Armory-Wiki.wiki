@@ -15,7 +15,7 @@ Having those components separated from each other allows reusing them in differe
 
 ***
 
-#### [[Guns]] (and throwables)
+#### [[Guns and Throwables]]
 
 ***
 
