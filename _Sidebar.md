@@ -1,6 +1,6 @@
 **[[Home]]**
 
-**Weapon Types & Modules**
+**[[Weapon Types & Modules]]**
 
 * [[Projectiles]]
 * [[Explosives]]
