@@ -9,7 +9,7 @@ Creating new guns and weapons is as easy as creating a few configuration files a
 
 ### Directory structure
 
-Because Armory can be used by multiple plugins on the server, it will create it's own base directory inside the servers plugins folder at: `<serverRoot>/plugins/Armory/`
+Because Armory can be used by multiple plugins on the server, it will create it's own base directory inside the server*s plugins folder at: `<serverRoot>/plugins/Armory/`
 
 The whole directory structure looks like this:
 
