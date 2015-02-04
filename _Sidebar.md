@@ -4,7 +4,7 @@
 
 * [[Projectiles]]
 * [[Explosives]]
-* [[Weapons]]
+* [[Guns]]
 * [[Airstrikes]]
 * [[Orbitalstrikes]]
 * [[Mines]]
