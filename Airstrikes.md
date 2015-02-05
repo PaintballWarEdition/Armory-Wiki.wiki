@@ -7,7 +7,7 @@ marking:
 
 activation:
   # World sounds which will be played when an airstrike is requested.
-  world sounds: 'ENDERMAN_STARE-10.0-2.0'
+  world sounds: 'ENDERMAN_STARE-10.0-2.0-0'
 
   # The delay in ticks until the first bomb is dropped.
   bombing delay: 80
