@@ -1,32 +1,47 @@
 All airstrike settings with their default values:
 ```yaml
 marking:
-  # Determines the maxmimum range a player can select the target location for an airstrike.
-  # Bounds: [1, 256]
+  # Determines the maxmimum range a player can select the target location
+  # for an airstrike. Bounds: [1, 256]
   maximum range: 160
+
 activation:
   # World sounds which will be played when an airstrike is requested.
   world sounds: 'ENDERMAN_STARE-10.0-2.0'
+
   # The delay in ticks until the first bomb is dropped.
   bombing delay: 80
+
 bombing:
   # The projectile settings to use for the bombs.
   bomb projectile settings: 'airstrike_bomb'
-  # The height relative to the target location at which the bombs are going to be dropped at.
+
+  # The height relative to the target location at which the bombs are going to
+  # be dropped at.
   drop height: 20
-  # The bombing will start at this distance ahead of the target location and will end at the same distance behind the target location.
+
+  # The bombing will start at this distance ahead of the target location
+  # and will end at the same distance behind the target location.
   range: 30
-  # The number of bombs which are going to be dropped per strike. The bomb drop locations will be spaced out to equally fill the full strike range.
+
+  # The number of bombs which are going to be dropped per strike.
+  # The bomb drop locations will be spaced out to equally fill the full strike range.
   bombs per strike: 15
+
   # The delay in ticks between the individual bomb drops.
   delay between bomb drops: 5
+
 parallel strikes:
-  # The amount of additional strikes, which drop their bombs simultaneously and parallel to the main strike. `0` to disable parallel strikes.
+  # The amount of additional strikes, which drop their bombs simultaneously and parallel
+  # to the main strike. `0` to disable parallel strikes.
   additional amount: 0
+
   # The distance between the parallel strikes.
   spacing: 3
+
 multiple strikes:
-  # The amount of additional delayed strikes. Each delayed strike will come with the configured amount of parallel strikes. `0` to disable.
+  # The amount of additional delayed strikes. Each delayed strike will come with
+  # the configured amount of parallel strikes. `0` to disable.
   additional amount: 0
   # The delay in ticks between the individual delayed strikes.
   delay: 20
