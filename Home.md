@@ -13,26 +13,36 @@ Because Armory can be used by multiple plugins on the server, it will create it'
 
 The whole directory structure looks like this:
 
-```
+```ruby
 ../plugins/ # The server's plugins folder
     +--Armory/ # Base directory for Armory
         |-- config.yml # Contains core Armory settings
+        |
         |-- lang/ # Contains all Armory language files
         |    |-- enUS.txt
         |    +-- ..
-        +-- modules/ # Each weapon module will get it's own sub-directory inside here
+        |
+        |   # Each weapon module will get it's own sub-directory inside here
+        +-- modules/
              |-- airstrikes/
-             |    |-- settings/ # All configuration files for a certain module go into this folder
+             |    |   # Contains all configuration files for a certain module
+             |    |-- settings/
              |    |    +-- ..
+             |    |
              |    +-- config.yml # Some modules might use a module config file
+             |
              |-- explosives/
              |    +-- settings/
+             |         |   # The config file names will be the identifier with
+             |         |   # which other configurations can reference it
              |         |-- airstrike_bomb.yml
              |         |-- grenade.yml
              |         +-- ..
+             |
              |-- projectiles/
              |    +-- settings/
              |         +-- ..
+             |
              |-- guns/
              |    +-- settings/
              |         |-- marker.yml
