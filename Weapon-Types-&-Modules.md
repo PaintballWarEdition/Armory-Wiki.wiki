@@ -28,9 +28,9 @@ messages:
 # whole match. The player won't be able to place new mines, if one of those
 # limits is reached.
 limits:
-  # The per-match limit. Bounds: [0, ∞)
+  # The per-match limit. 0 to disable the limit. Bounds: [0, ∞)
   match: 0
-  # The per-player limit. Bounds: [0, ∞)
+  # The per-player limit. 0 to disable the limit. Bounds: [0, ∞)
   player: 0
 ```
 
