@@ -52,7 +52,7 @@ item data:
   type: <item-type>
   # an optional item display name, supporting color codes
   display name: '&aSome item display name'
-  # a optional list of strings, each supporting color codes
+  # an optional list of strings, each supporting color codes
   lore:
   - 'Lore line 1'
   - 'Lore line 2'
