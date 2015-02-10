@@ -43,6 +43,24 @@ You can find an overview about blocks and items which use data values, and their
 
 ***
 
+#### Item Data
+
+An Item Data setting asks for a section containing an item type and additional, optional item information like item display name and item lore. This could look like this:
+``` yaml
+item data:
+  # the item type, as described above
+  type: <item-type>
+  # an optional item display name, supporting color codes
+  display name: '&aSome item display name'
+  # a optional list of strings, each supporting color codes
+  lore:
+  - 'Lore line 1'
+  - 'Lore line 2'
+  - ...
+```
+
+***
+
 #### Lists
 
 ***
