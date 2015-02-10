@@ -43,7 +43,7 @@ The whole directory structure looks like this:
              |    +-- settings/
              |         +-- ..
              |
-             |-- guns/
+             |-- guns_and_throwables/
              |    +-- settings/
              |         |-- marker.yml
              |         |-- grenade.yml
