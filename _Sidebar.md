@@ -2,8 +2,8 @@
 
 **[[Weapon Types & Modules]]**
 
-* [[Projectiles]] Module
-* [[Explosives]] Module
+* [[Projectiles Module]]
+* [[Explosives Module]]
 * [[Guns and Throwables]]
 * [[Airstrikes]]
 * [[Orbitalstrikes]]
