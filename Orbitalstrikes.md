@@ -16,22 +16,22 @@ projectile:
 
   # The speed at which the projectiles are launched. In case the projectile
   # is of type 'ray' this determines the ray's range, and should therefore
-  # be increased to something higher. Bounds: [0.0, ∞]
+  # be increased to something higher. Bounds: [0.0, ∞)
   speed: 4.0
 
 incoming:
   # The height at which the orbitalstrike starts coming down from.
-  # Bounds: [1, ∞]
+  # Bounds: [1, ∞)
   start height: 40
 
   # The time in ticks the orbitalstrike takes per block of height.
-  # Bounds: [1, ∞]
+  # Bounds: [1, ∞)
   ticks per block: 2
 
 bursts:
   # Each burst shoots projectiles horizontally in all direction.
   # Every burst shoots it's projectile one block higher than the last burst.
-  # Bounds: [1, ∞]
+  # Bounds: [1, ∞)
   amount: 4
 
   # The delay in ticks between bursts.
