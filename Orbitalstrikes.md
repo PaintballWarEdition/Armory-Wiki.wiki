@@ -5,6 +5,23 @@ Players will see the orbitalstrike incoming if they look into the sky above the 
 All orbitalstrike settings with their default values:
 
 ``` yaml
+# General weapon settings, and their values for the default airstrike:
+
+item:
+  type: BLAZE_ROD
+  display name: '&eOrbitalstrike'
+  lore: []
+
+messages:
+  on use: '&aIncoming space bombardment!'
+  killfeed: '{pre_target}{target_color}{target}{after_target} {feed_color}was pulverized by &r{pre_killer}{killer_color}{killer}{after_killer}'
+
+limits:
+  match: 3
+  player: 1
+
+# Orbitalstrike specific settings:
+
 marking:
   # Determines the maxmimum range a player can select the target location
   # for an orbitalstrike. Bounds: [1, 256]
