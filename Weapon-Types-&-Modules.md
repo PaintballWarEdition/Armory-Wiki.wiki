@@ -23,9 +23,10 @@ messages:
   killfeed: ''
 
 # Some weapons might be limited in the amount of cocurrently active instances.
-# For example mines: each player can only have a certain amount of placed mines,
-# and there can also only be a certain amount of active mines in the whole match.
-# The player won't be able to place new mines, if one of those limits is reached.
+# For example mines: each player can only have a certain amount of placed
+# mines, and there can also only be a certain amount of active mines in the
+# whole match. The player won't be able to place new mines, if one of those
+# limits is reached.
 limits:
   # The per-match limit. Bounds: [0, ∞)
   match: 0
