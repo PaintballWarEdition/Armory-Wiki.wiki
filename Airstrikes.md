@@ -4,7 +4,8 @@ After a configurable delay the bombing begins and bomb projectiles are dropped a
 
 All airstrike settings with their default values:
 ```yaml
-# General weapon settings, and their values for the default airstrike.
+# General weapon settings, and their values for the default airstrike:
+
 item:
   type: STICK
   display name: '&eAirstrike'
