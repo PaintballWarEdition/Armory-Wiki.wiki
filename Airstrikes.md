@@ -13,7 +13,7 @@ activation:
   # World sounds which will be played when an airstrike is requested.
   world sounds: 'ENDERMAN_STARE-10.0-2.0-0'
 
-  # The delay in ticks until the first bomb is dropped.
+  # The delay in ticks until the first bomb is dropped. Bounds: [0, ∞)
   bombing delay: 80
 
 bombing:
@@ -21,34 +21,40 @@ bombing:
   bomb projectile settings: 'airstrike_bomb'
 
   # The height relative to the target location at which the bombs are going
-  # to be dropped at.
+  # to be dropped at. Bounds: [0, ∞)
   drop height: 20
 
   # The bombing will start at this distance ahead of the target location
   # and will end at the same distance behind the target location.
+  # Bounds: [0, ∞)
   range: 30
 
   # The number of bombs which are going to be dropped per strike. The bomb
   # drop locations will be spaced out to equally fill the full strike range.
+  # Bounds: [1, ∞)
   bombs per strike: 15
 
-  # The delay in ticks between the individual bomb drops.
+  # The delay in ticks between the individual bomb drops. Bounds: [0, ∞)
   delay between bomb drops: 5
 
 parallel strikes:
   # The amount of additional strikes, which drop their bombs simultaneously
   # and parallel to the main strike. `0` to disable parallel strikes.
+  # Bounds: [0, ∞)
   additional amount: 0
 
   # The distance between the parallel strikes.
+  # Bounds: [0, ∞)
   spacing: 3
 
 multiple strikes:
   # The amount of additional delayed strikes. Each delayed strike will come
   # with the configured amount of parallel strikes. `0` to disable.
+  # Bounds: [0, ∞)
   additional amount: 0
 
   # The delay in ticks between the individual delayed strikes.
+  # Bounds: [0, ∞)
   delay: 20
 ```
 For documentation on how to configure the `bomb projectile` take a look at the [[Projectiles]] module.
