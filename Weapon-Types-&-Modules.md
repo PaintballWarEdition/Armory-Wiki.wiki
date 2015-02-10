@@ -7,7 +7,7 @@ Having those components separated from each other allows reusing them in differe
 
 ### Common Weapon Type Settings
 
-All weapon and gadget types share the following settings. However, not all weapons actually make use of all of those settings.
+All weapon types share the following settings. However, not all weapons actually make use of all of those settings.
 ```yaml
 # Defines the item which will represent the weapon in minecraft.
 item:
