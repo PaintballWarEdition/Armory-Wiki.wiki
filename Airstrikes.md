@@ -1,3 +1,7 @@
+While holding the configured item in hand, a fence post, which is only visible to you, is marking the location you are looking at. When you click, a mark is placed at that location, only visible to you again, and an airstrike is ordered to bomb the marked location.
+
+After a configurable delay the bombing begins and bomb projectiles are dropped a certain height above the marked location, one after the other, during an overflight from one side to another.
+
 All airstrike settings with their default values:
 ```yaml
 marking:
