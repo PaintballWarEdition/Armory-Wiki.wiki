@@ -4,6 +4,22 @@ After a configurable delay the bombing begins and bomb projectiles are dropped a
 
 All airstrike settings with their default values:
 ```yaml
+# General weapon settings, and their values for the default airstrike.
+item:
+  type: STICK
+  display name: '&eAirstrike'
+  lore: []
+
+messages:
+  on use: '&aAn airstrike is on its way!'
+  killfeed: '{pre_killer}{killer_color}{killer}{after_killer} {feed_color}bombed &r{pre_target}{target_color}{target}{after_target}'
+
+limits:
+  match: 3
+  player: 1
+
+# Airstrike specific settings:
+
 marking:
   # Determines the maxmimum range a player can select the target location
   # for an airstrike. Bounds: [1, 256]
