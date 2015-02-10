@@ -1,5 +1,5 @@
 Mines are blocks which can be placed down by a player and which have an explosive attached to them. If the explosive has for example the proximity trigger activated in it's configuration, the block will act as proximity mine.<br>
-Additionally mines can also get trigger when being shot by a projectile, or when being walked on, in case the block is a pressure plate.<br>
+Additionally mines can also get triggered when being shot by a projectile, or, in case the block is a pressure plate, when being walked on.<br>
 The item **has** to be of some placeable block type. Otherwise players won't be able to place down the mines.
 
 All mine settings with their default values:
