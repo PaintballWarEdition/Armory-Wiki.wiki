@@ -7,11 +7,11 @@ Having those components separated from each other allows reusing them in differe
 
 ***
 
-#### [[Projectiles]]
+#### [[Projectiles]] Module
 
 ***
 
-#### [[Explosives]]
+#### [[Explosives]] Module
 
 ***
 
