@@ -5,7 +5,7 @@ Players will see the orbitalstrike incoming if they look into the sky above the 
 All orbitalstrike settings with their default values:
 
 ``` yaml
-# General weapon settings, and their values for the default airstrike:
+# General weapon settings, and their values for the default orbitalstrike:
 
 item:
   type: BLAZE_ROD
