@@ -1,4 +1,4 @@
-Armory splits its functionality into different 'modules', which either add completely new weapon types (ex. Airstrikes, Mines, Gifts, ..), or which add components which can be used by other modules to build their final weapon from (ex. Projectiles, Explosives, ..).
+Armory splits its functionality into different '**modules**', which either add components which can be used by other modules to build their final weapon from (ex. Projectiles Module, Explosives Module, ..) or which add completely new **weapon types** (ex. Airstrikes, Mines, Gifts, ..).
 
 Having those components separated from each other allows reusing them in different weapons:
 * For example you can configure a bullet projectile once and then reuse it among different guns.
@@ -7,7 +7,7 @@ Having those components separated from each other allows reusing them in differe
 
 ### Common Weapon Type Settings
 
-All weapon types share the following settings. However, not all weapons actually make use of all of those settings.
+All **weapon types** share the following settings. However, not all weapons actually make use of all of those settings.
 ```yaml
 # Defines the item which will represent the weapon in minecraft.
 item:
