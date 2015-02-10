@@ -1,10 +1,13 @@
-
+Mines are blocks which can be placed down by a player and which have an explosive attached to them. If the explosive has for example the proximity trigger activated in it's configuration, the block will act as proximity mine.<br>
+Additionally mines can also get trigger when being shot by a projectile, or when being walked on, in case the block is a pressure plate.<br>
+The item **has** to be of some placeable block type. Otherwise players won't be able to place down the mines.
 
 All mine settings with their default values:
 ```yaml
 # General weapon settings, and their values for the default proximity_mine:
 
 item:
+  # This has to be some placeable block!
   type: FLOWER_POT_ITEM
   display name: '&eProximity Mine'
   lore: []
@@ -26,6 +29,8 @@ explosive:
   settings: 'proximity_mine'
 
 # The block type to use for the placed mine. Supports data values.
+# Any special block-specific meta data (like skull owner, etc.)
+# is currently not supported.
 block type: FLOWER_POT
 
 # If enabled, it is tried to prevent placing of mines, if they would block
