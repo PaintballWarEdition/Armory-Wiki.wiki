@@ -1,5 +1,7 @@
 **[[Home]]**
 
+**[[Main Configuration]]**
+
 **[[Weapon Types & Modules]]**
 
 * [[Projectiles Module]]
@@ -12,3 +14,5 @@
 * [[Gifts]]
 
 **[[Setting Types]]**
+
+**[[Language Files]]**
