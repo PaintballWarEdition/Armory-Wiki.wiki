@@ -1,8 +1,13 @@
-Gifts are items which will give the player a random other item or weapon when clicked. Additionally there are configurable options, which allow giving players gifts randomly when spawning.
+Gifts are items which will give the player a random weapon or other item when clicked. Additionally there are configurable options, which allow giving players gifts randomly when spawning.<br>
+And players can give gifts to other, allied players, by holding the gift item in hand and clicking the other player.
+
+Gifts currently don't support giving multiple items (a whole kit) to the player, yet.
 
 There is a module config which looks like this by default:
 ```yaml
-# Determines if players can get maximum one gift when spawning, instead of each gift having an independent chance to be given to the player.
+# Determines if players can get at maximum one gift when spawning,
+# instead of each gift having an independent chance to be given
+# to the player.
 max one gift on spawn: true
 ```
 
