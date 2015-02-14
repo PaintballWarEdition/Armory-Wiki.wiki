@@ -1,3 +1,5 @@
+Explosives can't be used by a player directly, but instead are used by multiple other modules to define their behavior.
+
 ```yaml
 explosion trigger:
   # The explosive will detonate after this amount of ticks.
