@@ -54,3 +54,5 @@ bursts:
   # The delay in ticks between bursts.
   delay: 2
 ```
+
+For documentation on how to configure the `projectile` take a look at the [[Projectiles Module]].
