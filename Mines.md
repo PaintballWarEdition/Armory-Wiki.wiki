@@ -49,3 +49,5 @@ can be shot by:
   allies: false
 
 ```
+
+For documentation on how to configure the `explosive` take a look at the [[Explosives Module]].
