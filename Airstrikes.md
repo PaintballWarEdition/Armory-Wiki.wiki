@@ -74,4 +74,4 @@ multiple strikes:
   # Bounds: [0, ∞)
   delay: 20
 ```
-For documentation on how to configure the `bomb projectile` take a look at the [[Projectiles]] module.
+For documentation on how to configure the `bomb projectile` take a look at the [[Projectiles Module]].
