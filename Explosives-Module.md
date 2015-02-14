@@ -73,7 +73,7 @@ potion effects:
   # The potion effects which get applied to allied players.
   friendly effects: []
 
-trigger:
+detonation:
   # A stacked list of effects which will be played when the
   # explosive detonates.
   effects: ''
