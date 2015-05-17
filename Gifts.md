@@ -22,8 +22,8 @@ item:
 
 messages:
   on use: ''
-  # The killfeed message is not used.
-  killfeed: ''
+  # The death message format is not used for gifts.
+  death message format: ''
 
 # Limits are not used.
 limits:
