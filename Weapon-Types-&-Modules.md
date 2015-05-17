@@ -19,8 +19,8 @@ messages:
   # Gets printed to the player when using the weapon.
   on use: ''
   # Might be used for customizable death messages in the future.
-  # Is not used currently.
-  killfeed: ''
+  # Is not used currently by Armory itself, but might be used by plugins using Armory weapons.
+  death message format: ''
 
 # Some weapons might be limited in the amount of cocurrently active instances.
 # For example mines: each player can only have a certain amount of placed
