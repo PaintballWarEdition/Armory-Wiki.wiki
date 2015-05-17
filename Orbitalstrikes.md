@@ -14,7 +14,7 @@ item:
 
 messages:
   on use: '&aIncoming space bombardment!'
-  killfeed: '{pre_target}{target_color}{target}{after_target} {feed_color}was pulverized by &r{pre_killer}{killer_color}{killer}{after_killer}'
+  death message format: '{pre_target}{target_color}{target}{after_target} {feed_color}was pulverized by &r{pre_killer}{killer_color}{killer}{after_killer}'
 
 limits:
   match: 3
