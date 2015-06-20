@@ -22,7 +22,7 @@ messages:
   # Is not used currently by Armory itself, but might be used by plugins using Armory weapons.
   death message format: ''
 
-# Some weapons might be limited in the amount of cocurrently active instances.
+# Some weapons might be limited in the amount of concurrently active instances.
 # For example mines: each player can only have a certain amount of placed
 # mines, and there can also only be a certain amount of active mines in the
 # whole match. The player won't be able to place new mines, if one of those
