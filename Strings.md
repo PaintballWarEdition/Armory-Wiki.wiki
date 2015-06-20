@@ -2,6 +2,7 @@ Strings are used whenever names, identifiers, messages or other kinds of text is
 Example:
 ```
 projectile:
+  # The name of the projectile configuration, in this case the grenade settings are used.
   settings: grenade
 ```
 
