@@ -41,7 +41,7 @@ Code    Result
 ```
 An overview over how the result of those color and formatting codes looks like can be found in the [**minecraft wiki**](http://minecraft.gamepedia.com/Formatting_codes).
 
-Note: If you use color codes, you have to surround the entire string with quotes as shown delow.
+Note: If you use color codes, you have to surround the entire string with quotes as shown below.
 
 ***
 
