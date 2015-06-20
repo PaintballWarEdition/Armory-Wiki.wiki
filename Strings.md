@@ -65,7 +65,7 @@ TODO: Currently non-ascii special characters are not yet supported, so they migh
 Some messages support special placeholders, which will be replaced with their corresponding values before being displayed.<br>
 Example:
 ```
-killfeed: '{killer_color}{killer}''s {feed_color}grenade was caught by &r{target_color}{target}'
+death message format: '{killer_color}{killer}''s {feed_color}grenade was caught by &r{target_color}{target}'
 ```
 If a player named 'Bob', who is in the red colored team, kills player 'Alice' with a grenade, who is in the blue colored team, the message printed could look like:
 ```
