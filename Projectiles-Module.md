@@ -17,7 +17,7 @@ trail:
 
 beeping:
   sounds: ''
-  interval ticks:
+  interval ticks: 5
 
 impact:
   sounds: ''
