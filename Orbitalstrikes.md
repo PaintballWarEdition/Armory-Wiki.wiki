@@ -46,7 +46,7 @@ incoming:
   ticks per block: 2
 
 bursts:
-  # Each burst shoots projectiles horizontally in all direction.
+  # Each burst shoots projectiles horizontally in all directions.
   # Every burst shoots it's projectile one block higher than the last burst.
   # Bounds: [1, ∞)
   amount: 4
