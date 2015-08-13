@@ -1,8 +1,8 @@
-**[[Home]]**
+####[[Home]]
 
-**[[Main Configuration]]**
+####[[Main Configuration]]
 
-**[[Weapon Types & Modules]]**
+####[[Weapon Types & Modules]]
 
 * [[Projectiles Module]]
 * [[Explosives Module]]
@@ -13,6 +13,6 @@
 * [[Turrets]]
 * [[Gifts]]
 
-**[[Setting Types]]**
+####[[Setting Types]]
 
-**[[Language Files]]**
+####[[Language Files]]
