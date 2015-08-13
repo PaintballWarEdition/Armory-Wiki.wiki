@@ -8,7 +8,7 @@ There is a module config which looks like this by default:
 # Determines if players can get at maximum one gift when spawning,
 # instead of each gift having an independent chance to be given
 # to the player.
-max one gift on spawn: true
+max-one-gift-on-spawn: true
 ```
 
 All gift settings with their default values:
@@ -17,13 +17,13 @@ All gift settings with their default values:
 
 item:
   type: CHEST
-  display name: '&eAGift'
+  display-name: '&eAGift'
   lore: []
 
 messages:
-  on use: ''
+  on-use: ''
   # The death message format is not used for gifts.
-  death message format: ''
+  death-message-format: ''
 
 # Limits are not used.
 limits:
@@ -40,7 +40,7 @@ limits:
 # gift is evaluated.
 # Default value is 0.0. The value shown here is the one of the
 # default gift.
-probability on spawn: 5.0
+probability-on-spawn: 5.0
 
 # A list of possible items the player can get when unwrapping the
 # gift. Those either specifiy the item data, or some other weapon.
@@ -55,7 +55,7 @@ gifts:
     # The item data.
     item:
       type: SNOW_BALL
-      display name: '&bPaintball'
+      display-name: '&bPaintball'
     # The item amount.
     amount: 50
     # The probability, that this item is given to the player, who
