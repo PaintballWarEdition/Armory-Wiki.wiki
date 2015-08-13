@@ -9,12 +9,12 @@ All orbitalstrike settings with their default values:
 
 item:
   type: BLAZE_ROD
-  display name: '&eOrbitalstrike'
+  display-name: '&eOrbitalstrike'
   lore: []
 
 messages:
-  on use: '&aIncoming space bombardment!'
-  death message format: '{pre_target}{target_color}{target}{after_target} {feed_color}was pulverized by &r{pre_killer}{killer_color}{killer}{after_killer}'
+  on-use: '&aIncoming space bombardment!'
+  death-message-format: '{pre_target}{target_color}{target}{after_target} {feed_color}was pulverized by &r{pre_killer}{killer_color}{killer}{after_killer}'
 
 limits:
   match: 3
@@ -25,7 +25,7 @@ limits:
 marking:
   # Determines the maxmimum range a player can select the target location
   # for an orbitalstrike. Bounds: [1, 256]
-  maximum range: 160
+  maximum-range: 160
 
 projectile:
   # The projectile settings to use.
@@ -39,11 +39,11 @@ projectile:
 incoming:
   # The height at which the orbitalstrike starts coming down from.
   # Bounds: [1, ∞)
-  start height: 40
+  start-height: 40
 
   # The time in ticks the orbitalstrike takes per block of height.
   # Bounds: [1, ∞)
-  ticks per block: 2
+  ticks-per-block: 2
 
 bursts:
   # Each burst shoots projectiles horizontally in all directions.
