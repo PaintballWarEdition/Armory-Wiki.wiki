@@ -1,23 +1,23 @@
 ```yaml
-projectile type: <projectile type>
-dropped item type: ''
+projectile-type: <projectile type>
+dropped-item-type: ''
 
 damage: 1.0
 
 burning: false
 
-incendiary duration: 0
+incendiary-duration: 0
 
 explosive:
   settings: ''
 
 trail:
   effects: ''
-  interval ticks: 2
+  interval-ticks: 2
 
 beeping:
   sounds: ''
-  interval ticks: 5
+  interval-ticks: 5
 
 impact:
   sounds: ''
@@ -25,14 +25,14 @@ impact:
 
 headshots:
   enabled: false
-  bonus damage: 0.0
-  shooter sounds: ''
-  victim sounds: ''
+  bonus-damage: 0.0
+  shooter-sounds: ''
+  victim-sounds: ''
 
-flight time:
-  bonus damage per tick: 0.0
-  maximum bonus damage: 0.0
-  required flight ticks: 0
+flight-time:
+  bonus-damage-per-tick: 0.0
+  maximum-bonus-damage: 0.0
+  required-flight-ticks: 0
 
 ```
 
