@@ -12,15 +12,15 @@ All **weapon types** share the following settings. However, not all weapons actu
 # Defines the item which will represent the weapon in minecraft.
 item:
   type: <item_type> # required
-  display name: ''
+  display-name: ''
   lore: []
 
 messages:
   # Gets printed to the player when using the weapon.
-  on use: ''
+  on-use: ''
   # Might be used for customizable death messages in the future.
   # Is not used currently by Armory itself, but might be used by plugins using Armory weapons.
-  death message format: ''
+  death-message-format: ''
 
 # Some weapons might be limited in the amount of concurrently active instances.
 # For example mines: each player can only have a certain amount of placed
