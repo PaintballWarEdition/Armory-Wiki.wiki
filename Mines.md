@@ -14,7 +14,7 @@ item:
 
 messages:
   on-use: '&aProximity mine is active!'
-  death-message-format: '{pre_target}{target_color}{target}{after_target} {feed_color}ran into &r{pre_killer}{killer_color}{killer}''s{after_killer} &r{feed_color}trap'
+  death-message-format: '{pre_victim}{victim_color}{victim}{after_victim} {feed_color}ran into &r{pre_killer}{killer_color}{killer}''s{after_killer} &r{feed_color}trap'
 
 limits:
   match: 50
