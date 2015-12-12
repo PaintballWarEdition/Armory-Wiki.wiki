@@ -13,7 +13,7 @@ item:
 
 messages:
   on-use: '&aAn airstrike is on its way!'
-  death-message-format: '{pre_killer}{killer_color}{killer}{after_killer} {feed_color}bombed &r{pre_target}{target_color}{target}{after_target}'
+  death-message-format: '{pre_killer}{killer_color}{killer}{after_killer} {feed_color}bombed &r{pre_victim}{victim_color}{victim}{after_victim}'
 
 limits:
   match: 3
