@@ -20,7 +20,8 @@ beeping:
   interval-ticks: 5
 
 impact:
-  sounds: ''
+  world-sounds: ''
+  player-sounds: ''
   effects: ''
 
 headshots:
