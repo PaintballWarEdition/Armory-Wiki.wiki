@@ -19,7 +19,7 @@ The whole directory structure looks like this:
         |-- config.yml # Contains core Armory settings
         |
         |-- lang/ # Contains all Armory language files
-        |    |-- enUS.txt
+        |    |-- default_enUS.txt
         |    +-- ..
         |
         |   # Each weapon module will get it's own sub-directory inside here
