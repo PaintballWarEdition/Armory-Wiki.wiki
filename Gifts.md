@@ -47,7 +47,7 @@ probability-on-spawn: 5.0
 # Besides the item, each entry also specifies the item amount and
 # the probability for the individual entry to be chosen, when the
 # gift is unwrapped. And they contain an optional message, which
-# is print to the player, who is unwrapping the gift.
+# is printed to the player, who is unwrapping the gift.
 # The list is empty by default. The list shown here is the one of
 # the default gift.
 gifts:
