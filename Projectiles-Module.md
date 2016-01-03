@@ -43,4 +43,4 @@ flight-time:
 
 Special behaviors:
 * `ITEM`: Item projectiles don't generate hit or impact events. They can for example be used for time triggered explosives, like grenades.
-* `RAY`: Ray projectiles are like invisible and infinite fast projectiles, which hit exactly where the shooter is looking at.
+* `RAY`: Ray projectiles are invisible and infinitely fast projectiles, which hit exactly where the shooter is looking at.
