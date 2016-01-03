@@ -34,7 +34,7 @@ limits:
 
 # The probability in percent that a player gets this gift item when
 # spawning.
-# In case there are multiple gifts and 'max one gift on spawn' is
+# In case there are multiple gifts and 'max-one-gift-on-spawn' is
 # active, one gift will be selected first, depending on the
 # individual probabilities, before this probability of the selected
 # gift is evaluated.
