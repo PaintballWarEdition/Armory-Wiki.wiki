@@ -12,8 +12,8 @@ explosion-trigger:
     # 0.0 to disable proximity trigger.
     range: 0.0
 
-    # The interval in ticks, how often the explosives checks for
-    # near enemies.
+    # The interval in ticks, how often the explosive checks for
+    # nearby enemies.
     scan-interval-in-ticks: 10
 
 # Ticking will make the explosive emit a sound in a defined interval.
